@@ -1,0 +1,5 @@
+--- EXPENSE TRACKER SUMMARY REPORT ---
+Total Expenditure: INR 4,055,643.94
+Average Spending: INR 5,069.55
+Highest Spending Category: Investment
+--------------------------------------
